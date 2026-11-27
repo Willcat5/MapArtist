@@ -39,8 +39,7 @@ max-upload-size-megabytes: 10
 map-protection-itemdestruction: true
 
 # Item-frame "resistance" for LOCKED MapArtist maps: a player must hit the
-# frame this many times within one second before it breaks. No one bypasses
-# it, not even the owner or admins. Set to -1 to make locked frames
+# frame this many times within one second before it breaks. Set to -1 to make locked frames
 # unbreakable, or 0 to disable the protection entirely. NOTE: this only
 # protects the item frame itself; the block behind the frame is not affected.
 map-protection-break-resistance: 3

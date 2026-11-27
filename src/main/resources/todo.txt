@@ -1,0 +1,5 @@
+Extra bits before release:
+1. write a wiki page for the project
+2. create a demo video showcasing the plugin's features
+
+4. make a template recipe datapack.
